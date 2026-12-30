@@ -11,7 +11,6 @@
 * 🎂 **Age:** 16
 * 💻 **Focus:** Earn a degree in computer science and work as a front-end developer.
 *  I like one piece, dandadan, pokemon , jojo, demon slayer.
-*  
 * 🎸 I like Deftones, Guns N' Roses, Sevendust, Korn, black sabbath.
 
 ---
